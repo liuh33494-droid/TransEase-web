@@ -349,9 +349,9 @@
               <span>现已发布</span>
             </div>
             <h3 class="matrix-platform-title">macOS 桌面端</h3>
-            <div class="matrix-platform-target">macOS 14.0+ · Universal</div>
+            <div class="matrix-platform-target">macOS 12.0+ · Universal</div>
             <p class="matrix-platform-desc">
-              采用 Swift 与 AppKit 原生构建，完整支持 Apple Silicon 与 Intel 双芯片架构。
+              采用 Swift 与 AppKit 原生构建，完整支持 Apple Silicon 与 Intel 双芯片架构（电脑内录需 macOS 13+，12.x 支持物理麦与全屏/透镜翻译）。
             </p>
             <a href="#download" class="btn btn-primary btn-sm">下载 macOS 版</a>
           </div>
@@ -472,8 +472,8 @@
             </button>
             <div class="faq-answer">
               <div class="faq-answer-inner">
-                当前内测包尚未接入付费 Apple 公证签名，下载后系统会常规触发 macOS Gatekeeper 拦截。放行方法（适配 macOS 14 / 15 Sequoia 及以上）：<br>
-                1. 先点击弹窗中的「完成 / 好」，随后打开「<strong>系统设置 -> 隐私与安全性</strong>」，向下滚动至“安全性”栏点击 TransEase 旁的「<strong>仍要打开</strong>」并验证密码；<br>
+                当前内测包尚未接入付费 Apple 公证签名，下载后系统会常规触发 macOS Gatekeeper 拦截。放行方法（适配 macOS 12 Monterey 至 macOS 15+）：<br>
+                1. 先点击弹窗中的「完成 / 好」，随后打开「<strong>系统设置 / 系统偏好设置 -> 隐私与安全性</strong>」，向下滚动至“安全性”栏点击 TransEase 旁的「<strong>仍要打开</strong>」并验证密码；<br>
                 2. 或直接在终端运行 <code>xattr -cr /Applications/TransEase.app</code> 一键解除隔离拦截。
               </div>
             </div>
@@ -542,7 +542,7 @@
             </a>
           </div>
           <div style="font-size: 13px; color: var(--text-muted); display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;">
-            <span>macOS 14.0+ (Apple Silicon &amp; Intel)</span>
+            <span>macOS 12.0+ (Apple Silicon &amp; Intel)</span>
             <span>Windows 10 / 11 (64-bit)</span>
           </div>
         </div>
