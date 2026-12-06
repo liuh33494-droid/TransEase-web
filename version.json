@@ -3,6 +3,6 @@
   "build": 311,
   "releaseDate": "2026-12-06",
   "name": "TransEase 极速随动透镜与多语种同传字幕",
-  "releaseNotes": "1. 重构 macOS 客户端主页为原生侧边栏工作台与 2×2 实时工具卡片矩阵，并整理顶栏与全局热键分组\n2. 随动透镜新增两阶段极速出字、自适应漫画竖排开关与一键 AI 精翻，绕开 macOS 27 ANE/E5RT OCR 故障\n3. 同声传译新增「仅中文」单独字幕模式，提升低音量灵敏度并支持 macOS 12.0+ Universal 通用运行",
+  "releaseNotes": "1. 重构 macOS 客户端主页为原生侧边栏工作台与 2×2 实时工具卡片矩阵，并整理顶栏与全局热键分组\n2. 随动透镜新增两阶段极速出字、自适应漫画竖排开关与一键 AI 精翻，绕开 macOS 27 ANE/E5RT OCR 故障\n3. 同声传译新增「仅中文」单独字幕模式，提升低音量灵敏度并支持 macOS 12.0+ Universal 通用运行\n4. 系统权限新增一键「重置旧授权」与 30 秒自动轮询刷新，修复覆盖更新后开关已开仍显示未授权的问题",
   "downloadUrl": "https://liuh33494-droid.github.io/TransEase-web/downloads/TransEase_macOS.dmg"
 }

@@ -509,6 +509,20 @@
 
           <div class="faq-item">
             <button class="faq-question">
+              <span>覆盖更新后，系统设置里权限开关明明已开却仍显示未授权怎么办？</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                当前内测包采用本地签名，覆盖更新后会变更二进制签名哈希；在 macOS「系统设置 -> 隐私与安全性」中单纯把开关关掉再打开不会更新旧签名记录。解决方法（任选其一）：<br>
+                1. 直接在透镜「<strong>偏好设置 -> 系统权限</strong>」点击未生效项右侧的「<strong>重置旧授权</strong>」，自动清理旧签名缓存后在弹出的系统设置中重新开启开关（30 秒内自动转绿；若为「屏幕录制」，开启后请完全退出并重开透镜）；<br>
+                2. 或在系统设置列表中选中 <code>TransEase.app</code>，点击左下角「<strong>-</strong>」彻底删除，再点「<strong>+</strong>」重新添加 <code>/Applications/TransEase.app</code> 并开启开关。
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
               <span>为什么桌面版优先通过官网分发而不是 Mac App Store？</span>
               <span class="faq-icon">+</span>
             </button>
