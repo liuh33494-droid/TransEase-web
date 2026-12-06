@@ -1,8 +1,8 @@
 {
   "version": "3.1.1",
   "build": 311,
-  "releaseDate": "2026-11-28",
+  "releaseDate": "2026-12-06",
   "name": "TransEase 极速随动透镜与多语种同传字幕",
-  "releaseNotes": "1. AI 深度解析新增国内直连 DeepSeek / 通义千问及 OpenAI 兼容接口（日常翻译完全不依赖 Gemini）\n2. 修复随动透镜与全屏覆盖在宽栏推文下向右越界、多行折行压盖及增量重影问题\n3. 应用内版本检查支持同版本 Build 增量检测与更新说明展示",
+  "releaseNotes": "1. 重构 macOS 客户端主页为原生侧边栏工作台与 2×2 实时工具卡片矩阵，并整理顶栏与全局热键分组\n2. 随动透镜新增两阶段极速出字、自适应漫画竖排开关与一键 AI 精翻，绕开 macOS 27 ANE/E5RT OCR 故障\n3. 同声传译新增「仅中文」单独字幕模式，提升低音量灵敏度并支持 macOS 12.0+ Universal 通用运行",
   "downloadUrl": "https://liuh33494-droid.github.io/TransEase-web/downloads/TransEase_macOS.dmg"
 }
