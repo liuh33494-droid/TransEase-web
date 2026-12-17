@@ -1,8 +1,12 @@
 {
   "version": "3.1.1",
-  "build": 311,
-  "releaseDate": "2026-12-06",
+  "build": 312,
+  "releaseDate": "2026-12-17",
   "name": "TransEase 极速随动透镜与多语种同传字幕",
-  "releaseNotes": "1. 重构 macOS 客户端主页为原生侧边栏工作台与 2×2 实时工具卡片矩阵，并整理顶栏与全局热键分组\n2. 随动透镜新增两阶段极速出字、自适应漫画竖排开关与一键 AI 精翻，绕开 macOS 27 ANE/E5RT OCR 故障\n3. 同声传译新增「仅中文」单独字幕模式，提升低音量灵敏度并支持 macOS 12.0+ Universal 通用运行\n4. 系统权限新增一键「重置旧授权」与 30 秒自动轮询刷新，修复覆盖更新后开关已开仍显示未授权的问题",
-  "downloadUrl": "https://liuh33494-droid.github.io/TransEase-web/downloads/TransEase_macOS.dmg"
+  "releaseNotes": "1. 安全性与稳定性全面加固：macOS 密钥迁移至系统 Keychain（多 AI 厂商独立保存不覆盖），修复安全密码框误回退复制、同传 NFD/Emoji 断句崩溃、OCR SyncBox 与语音探测竞态\n2. 极速性能重构：解除设置页同传期间 16Hz 磁盘 I/O，随动透镜零离屏重光栅化与单次排版，视频字幕后台灰度容差 Diff 与暂停停表，macOS 14.2+ 同传优先轻量 CoreAudio Process Tap\n3. 体验与能力增强：修复随动透镜锁定热键与跨屏串屏、取消全局 Esc 误杀后台同传；接入 macOS 26+ Apple 原生离线翻译、词典真人发音、主面板缓存/真 LRU 与 AI 分片精翻\n4. 工程与跨端修复：补齐 Hardened Runtime 麦克风 Entitlements、双架构并行构建、修复官网 Windows 下载弹窗报错及 Windows 端无边框拖拽/托盘/熔断",
+  "downloadUrl": "https://liuh33494-droid.github.io/TransEase-web/downloads/TransEase_macOS.dmg",
+  "sha256": {
+    "dmg": "70f651b7ec652d02eea96f39555ebd263879e1947fff00860d226f707ff7fe6a",
+    "zip": "37d31cc3f822a9e23032745e7771824314a6f69df00913d61f3dd79c4c670dd7"
+  }
 }

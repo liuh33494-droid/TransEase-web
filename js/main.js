@@ -195,3 +195,36 @@ function initReservationForm() {
     statusEl.style.color = '#94a3b8';
   });
 }
+
+/**
+ * Windows 下载渠道弹窗控制（供 index.html 按钮直接调用）
+ */
+function openWindowsDownloadModal() {
+  const modal = document.getElementById('winDownloadModal');
+  if (!modal) return;
+  modal.style.display = 'flex';
+  document.body.style.overflow = 'hidden';
+}
+
+function closeWindowsDownloadModal() {
+  const modal = document.getElementById('winDownloadModal');
+  if (!modal) return;
+  modal.style.display = 'none';
+  document.body.style.overflow = '';
+}
+
+document.addEventListener('click', (e) => {
+  const modal = document.getElementById('winDownloadModal');
+  if (modal && e.target === modal) {
+    closeWindowsDownloadModal();
+  }
+});
+
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') {
+    const modal = document.getElementById('winDownloadModal');
+    if (modal && modal.style.display === 'flex') {
+      closeWindowsDownloadModal();
+    }
+  }
+});

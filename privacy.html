@@ -38,7 +38,7 @@
       <header class="legal-header">
         <h1 class="legal-title">隐私政策 (Privacy Policy)</h1>
         <div class="legal-meta">
-          <span>最近更新日期：2026 年 11 月 20 日</span> · <span>适用平台：macOS / iOS / Android / Windows 全端通用</span>
+          <span>最近更新日期：2026 年 12 月 17 日</span> · <span>适用平台：macOS / Windows 全端通用</span>
         </div>
       </header>
 
@@ -73,7 +73,10 @@
         <p>当本软件识别到待翻译的文本后，会将纯文本字符串发送至翻译引擎。关于网络请求的具体说明：</p>
         <ul>
           <li>
-            <strong>用户自主配置直连</strong>：若您在设置中启用了“百度翻译官方直连”，软件直接使用您自备的官方 App ID 与密钥调用百度官方开放接口，通信全程通过 HTTPS 加密，直接往返于您的电脑与官方服务器之间。
+            <strong>用户自主配置直连与 AI 深度解析</strong>：若您在设置中启用了百度翻译官方直连，或自主配置了 DeepSeek、通义千问 Qwen、Google Gemini 或自定义 OpenAI 兼容接口进行长难句剖析与语境精翻，软件直接使用您自备的凭证经 HTTPS 直连对应官方服务商，且按厂商独立隔离保存。
+          </li>
+          <li>
+            <strong>Apple 原生离线翻译与语音识别</strong>：在 macOS 26 及以上系统中，您可选用系统本地离线语音模型与 Apple 原生离线翻译通道，纯本机完成推理，零外网数据出境。
           </li>
           <li>
             <strong>零中继服务器</strong>：开发者团队没有架设任何用于中转或嗅探用户翻译文本的中间服务器。您的翻译内容不会经过任何第三方中间人。
@@ -86,10 +89,10 @@
         <h2>四、数据存储与持久化政策</h2>
         <ul>
           <li>
-            <strong>用户配置数据</strong>：您的快捷键习惯、首选语言、代理设置以及百度 API Key 等敏感设置项，均加密存储于您本机的 macOS UserDefaults 或受保护的本地偏好文件中，绝不上传云端。
+            <strong>敏感密钥与偏好设置</strong>：在 macOS 客户端中，您的百度翻译密钥以及 Gemini / DeepSeek / 通义千问 / 自定义 AI API Key 均存储于系统级 <strong>macOS Keychain（钥匙串）</strong>中，普通界面偏好保存在本机 UserDefaults；所有凭证绝不上传至开发者服务器。
           </li>
           <li>
-            <strong>翻译历史记录</strong>：视频字幕的全文抽屉或翻译历史仅在当前会话的本地内存中维护（上限 120 句），您可以随时点击“清空历史”或关闭软件，所有瞬态记录随即清空。
+            <strong>本地历史、生词本与脱敏诊断</strong>：翻译历史、生词本与本地离线译文缓存仅保存在您本机 <code>~/Library/Application Support/TransEase/</code> 目录，可随时一键清空；内测诊断报告严格脱敏，自动过滤密钥与长令牌，且绝不包含您的原文与译文内容。
           </li>
         </ul>
 
